@@ -125,14 +125,24 @@ export const api = {
       { contractId }
     ),
 
-  getPdfDownloadUrl: (
+  /** Fetches the PDF bytes and returns a local blob: URL for viewing/printing/downloading. */
+  getPdfDownloadUrl: async (
     contractId: string,
     type: "unsigned" | "signed"
-  ) =>
-    adminCall<
+  ): Promise<{ url: string }> => {
+    const { pdfBase64 } = await adminCall<
       { contractId: string; type: "unsigned" | "signed" },
-      { url: string }
-    >("getSignedPdfDownloadUrl", { contractId, type }),
+      { pdfBase64: string }
+    >("getSignedPdfDownloadUrl", { contractId, type });
+    const bin = atob(pdfBase64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    if (bin.slice(0, 5) !== "%PDF-") {
+      throw new Error(`The stored ${type} PDF is empty or invalid (${bytes.length} bytes).`);
+    }
+    const blob = new Blob([bytes], { type: "application/pdf" });
+    return { url: URL.createObjectURL(blob) };
+  },
 
   emailSignedCopy: (
     contractId: string,

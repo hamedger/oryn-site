@@ -38,7 +38,7 @@ export async function sendSigningLinkEmail(params: {
   const resend = getResend();
   if (!resend) {
     await markEmailFailed(emailId, "RESEND_API_KEY not configured");
-    return;
+    throw new Error("Email is not configured (RESEND_API_KEY missing).");
   }
 
   const onboardingPayment = params.onboardingFeePaymentLink
@@ -67,6 +67,7 @@ export async function sendSigningLinkEmail(params: {
       subject: "Your Oryn Service Agreement — Please Review & Sign",
       html,
     });
+    if (result.error) throw new Error(result.error.message || "Resend rejected the email");
     await markEmailSent(emailId, result.data?.id ?? null);
     await sendAdminSigningNotification({
       contractId: params.contractId,
@@ -100,7 +101,11 @@ export async function sendSignedCopyEmails(params: {
     recipients.push({ email: adminNotifyEmail(), type: "admin_notification" });
   }
 
-  const downloadUrl = await getSignedDownloadUrl(params.signedPdfPath, 60 * 24 * 7);
+  // The PDF is attached; the link is a bonus and needs signBlob IAM permission.
+  const downloadUrl = await getSignedDownloadUrl(params.signedPdfPath, 60 * 24 * 7).catch((err) => {
+    console.warn("Signed download URL unavailable:", err instanceof Error ? err.message : err);
+    return null;
+  });
   const bucket = getStorage().bucket();
   const file = bucket.file(params.signedPdfPath);
   const [pdfBuffer] = await file.download();
@@ -129,7 +134,7 @@ export async function sendSignedCopyEmails(params: {
     const html = `
       <p>${isAdmin ? "A contract has been signed." : `Hello ${params.clientName},`}</p>
       <p>${isAdmin ? `Contract ${params.contractId} was electronically signed by ${params.clientName}.` : "Thank you for signing your Oryn service agreement. A copy is attached and available via the secure link below."}</p>
-      <p><a href="${downloadUrl}">Download Signed Agreement (secure link, expires in 7 days)</a></p>
+      ${downloadUrl ? `<p><a href="${downloadUrl}">Download Signed Agreement (secure link, expires in 7 days)</a></p>` : ""}
       <p>— Oryn Inc.</p>
     `;
 
@@ -148,6 +153,7 @@ export async function sendSignedCopyEmails(params: {
           },
         ],
       });
+      if (result.error) throw new Error(result.error.message || "Resend rejected the email");
       await markEmailSent(emailId, result.data?.id ?? null);
     } catch (err) {
       await markEmailFailed(
@@ -195,6 +201,7 @@ async function sendAdminSigningNotification(params: {
       subject: `${action}: ${params.clientName}`,
       html,
     });
+    if (result.error) throw new Error(result.error.message || "Resend rejected the email");
     await markEmailSent(emailId, result.data?.id ?? null);
   } catch (err) {
     await markEmailFailed(

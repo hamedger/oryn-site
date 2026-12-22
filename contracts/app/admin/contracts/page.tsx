@@ -97,7 +97,8 @@ export default function AdminContractsPage() {
       if (action === "unsigned-pdf" || action === "signed-pdf") {
         const type = action === "signed-pdf" ? "signed" : "unsigned";
         const { url } = await api.getPdfDownloadUrl(contractId, type);
-        window.open(url, "_blank");
+        const w = window.open(url, "_blank");
+        w?.addEventListener("load", () => w.print());
         return;
       }
       if (action === "email-copy") {

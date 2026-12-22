@@ -1,4 +1,5 @@
 import { getFirestore, FieldValue } from "firebase-admin/firestore";
+import { getStorage } from "firebase-admin/storage";
 import { HttpsError } from "firebase-functions/v2/https";
 import {
   renderContractText,
@@ -262,15 +263,20 @@ export async function handleSendContract(
 
   const signingUrl = getSigningUrl(rawToken);
 
-  await sendSigningLinkEmail({
-    contractId,
-    recipientEmail: data.clientEmail as string,
-    clientName: data.clientName as string,
-    signingUrl,
-    onboardingFeePaymentLink: (data.onboardingFeePaymentLink as string) || null,
-    monthlyFeePaymentLink: (data.monthlyFeePaymentLink as string) || null,
-    isResend,
-  });
+  try {
+    await sendSigningLinkEmail({
+      contractId,
+      recipientEmail: data.clientEmail as string,
+      clientName: data.clientName as string,
+      signingUrl,
+      onboardingFeePaymentLink: (data.onboardingFeePaymentLink as string) || null,
+      monthlyFeePaymentLink: (data.monthlyFeePaymentLink as string) || null,
+      isResend,
+    });
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : "Email failed";
+    throw new HttpsError("unavailable", `Contract saved, but the email could not be sent: ${msg}`);
+  }
 
   await createAuditLog({
     contractId,
@@ -618,7 +624,7 @@ export async function handleGetContractDetail(contractId: string): Promise<Recor
     signatureImageUrl = await getSignedDownloadUrl(
       acceptance.signatureImagePath as string,
       30
-    );
+    ).catch(() => null);
   }
 
   return {
@@ -645,7 +651,7 @@ export async function handleGetContractDetail(contractId: string): Promise<Recor
 export async function handlePdfDownloadUrl(
   contractId: string,
   type: "unsigned" | "signed"
-): Promise<{ url: string }> {
+): Promise<{ pdfBase64: string }> {
   const snap = await db().collection("contracts").doc(contractId).get();
   if (!snap.exists) throw new HttpsError("not-found", "Contract not found.");
 
@@ -659,8 +665,13 @@ export async function handlePdfDownloadUrl(
     throw new HttpsError("not-found", `${type} PDF not available.`);
   }
 
-  const url = await getSignedDownloadUrl(path, 15);
-  return { url };
+  // Return the bytes directly instead of a signed URL: signing URLs requires
+  // the iam.serviceAccounts.signBlob permission on the runtime service account.
+  const file = getStorage().bucket().file(path);
+  const [exists] = await file.exists();
+  if (!exists) throw new HttpsError("not-found", `${type} PDF file is missing.`);
+  const [buf] = await file.download();
+  return { pdfBase64: buf.toString("base64") };
 }
 
 export async function handleEmailSignedCopy(
