@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Dashboard for Multi-Store Chains | BookAPT by Oryn</title>
+  <meta name="description" content="See how a fast-food brand with several stores runs on BookAPT: orders by hour, sales and wait time by store, low-stock alerts, live offers and suggested actions.">
+  <link rel="canonical" href="https://orynsolutions.io/restaurant-dashboard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oryn">
+  <meta property="og:url" content="https://orynsolutions.io/restaurant-dashboard.html">
+  <meta property="og:title" content="Restaurant Dashboard for Multi-Store Chains | BookAPT by Oryn">
+  <meta property="og:description" content="See how a fast-food brand with several stores runs on BookAPT: orders by hour, sales and wait time by store, low-stock alerts, live offers and suggested actions.">
+  <meta property="og:image" content="https://orynsolutions.io/assets/ORYN_Logo_Web_Assets/oryn_logo_vertical_1024.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="icon" type="image/png" href="assets/ORYN_Logo_Web_Assets/oryn_logo_vertical_32.png">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header class="header">
+    <div class="header-in">
+      <a class="logo" href="index.html" aria-label="Oryn home"><img src="assets/logos/oryn_logo_trimmed_240.png" alt="Oryn"></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Menu"><span></span><span></span><span></span></label>
+      <nav class="nav" aria-label="Main">
+        <a href="bookapt.html">BookAPT</a>
+        <a href="index.html#websites">Websites</a>
+        <a href="index.html#industries">Industries</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-tel" href="tel:+12489075504">(248) 907-5504</a>
+      <div class="header-btns"><a class="btn btn-small btn-outline" href="tel:+12489075504" data-book>Book appointment</a><a class="btn btn-small" href="mailto:info@orynsolutions.io?subject=BookAPT%20demo" data-demo>Get a demo</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="k"><img src="assets/bookapt/bookapt-icon-192.png" alt="">BookAPT for restaurants</p>
+        <h1 class="h1">Every store. Every rush.</h1>
+        <p class="lead">This is how a burger brand with four stores runs on BookAPT. Orders, wait times, stock and offers, all on one screen.</p>
+        <div class="switch" role="navigation" aria-label="Industry">
+          <a href="auto-service-dashboard.html">Auto service</a>
+          <a aria-current="page" href="restaurant-dashboard.html">Restaurants</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="screen">
+      <div class="browser" role="img" aria-label="Sample BookAPT dashboard for Burger &amp; Grill Co.">
+        <div class="browser-bar"><i></i><i></i><i></i><span>app.bookapt.io / burger-grill / overview</span></div>
+        <div class="app">
+          <aside class="app-side">
+            <div class="app-brand"><img src="assets/bookapt/bookapt-icon-192.png" alt=""><strong>BookAPT</strong></div>
+            <span class="on">Overview</span><span>Orders</span><span>Menu</span><span>Inventory</span><span>Offers</span><span>Catering requests</span><span>Staff</span>
+            <div class="note">Sample data &middot; for illustration</div>
+          </aside>
+          <div class="app-main">
+            <div class="app-top">
+              <div><p>Burger &amp; Grill Co.</p><h2>All stores &middot; Today</h2></div>
+              <div class="seg"><span class="on">All</span><span>Dearborn</span><span>Troy</span><span>Novi</span><span>Canton</span></div>
+            </div>
+            <div class="kpis"><div class="kpi"><p>Sales</p><p>$14,820</p><p>+8% vs last Tuesday</p></div><div class="kpi"><p>Orders</p><p>1,034</p><p>412 online</p></div><div class="kpi"><p>Avg ticket</p><p>$14.33</p><p>+$0.90</p></div><div class="kpi"><p>Catering requests</p><p>6</p><p>2 need a reply</p></div></div>
+            <div class="app-grid">
+              <div class="col">
+                <div class="panel">
+                  <div class="panel-h"><p>Orders by hour</p><p>Peak 12&ndash;1 PM &middot; Slow 2&ndash;4 PM</p></div>
+                  <div class="bars"><div class="bar"><i style="height: 20%"></i><span>10</span></div><div class="bar"><i style="height: 35%"></i><span>11</span></div><div class="bar"><i style="height: 62%"></i><span>12</span></div><div class="bar"><i style="height: 95%"></i><span>1</span></div><div class="bar"><i style="height: 88%"></i><span>2</span></div><div class="bar"><i class="low" style="height: 30%"></i><span>3</span></div><div class="bar"><i class="low" style="height: 22%"></i><span>4</span></div><div class="bar"><i style="height: 40%"></i><span>5</span></div><div class="bar"><i style="height: 78%"></i><span>6</span></div><div class="bar"><i style="height: 90%"></i><span>7</span></div><div class="bar"><i style="height: 70%"></i><span>8</span></div><div class="bar"><i style="height: 45%"></i><span>9</span></div></div>
+                  <div class="legend"><span><b></b>Normal</span><span><b class="low"></b>Slow hours</span></div>
+                </div>
+                <div class="panel">
+                  <div class="panel-h"><p>Stores</p></div>
+                  <div class="table-wrap"><table class="table"><thead><tr><th>Store</th><th>Orders</th><th>Sales</th><th>Avg wait</th><th>Top item</th></tr></thead><tbody><tr><td>Dearborn</td><td>318</td><td>$4,610</td><td>6 min</td><td>Double smash</td></tr><tr><td>Troy</td><td>274</td><td>$3,920</td><td>9 min</td><td>Wings combo</td></tr><tr><td>Novi</td><td>241</td><td>$3,410</td><td>5 min</td><td>Chicken sandwich</td></tr><tr><td>Canton</td><td>201</td><td>$2,880</td><td>7 min</td><td>Double smash</td></tr></tbody></table></div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="actions-panel"><p>Suggested actions</p><div class="action"><p>All stores slow down 2&ndash;4 PM. Send a $2-off afternoon combo to nearby customers?</p><p>Launch offer &rsaquo;</p></div><div class="action"><p>Troy will run out of wings by 6 PM at today&rsquo;s pace.</p><p>Reorder &rsaquo;</p></div><div class="action"><p>Troy wait time is 9 min, highest of all stores. Add a cashier at dinner?</p><p>Open schedule &rsaquo;</p></div></div>
+                <div class="panel feed"><p>Live offers</p><div class="feed-item"><div><p>Lunch combo $9.99</p><p>All stores &middot; ends Friday</p></div><strong>186 used</strong></div><div class="feed-item"><div><p>Free fries with app order</p><p>Novi, Canton</p></div><strong>74 used</strong></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sample-note">Sample business and numbers, for illustration. Your dashboard shows your own locations.</p>
+    </div>
+
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <h2 class="h2">Know every store before the dinner rush.</h2>
+          <p class="sub">The owner app keeps all four stores in your pocket.</p>
+          <div class="points"><div><h3>Catering requests, straight to your phone</h3><p>Big orders and catering quotes reach you right away, not a shared inbox.</p></div><div><h3>Compare stores at a glance</h3><p>Sales, orders, wait time and top sellers, store by store.</p></div><div><h3>Fill the afternoon slump</h3><p>BookAPT spots slow hours and suggests a short, limited offer to bring people in.</p></div><div><h3>Stay ahead of stock and staffing</h3><p>Low-stock warnings and long waits show up before customers notice.</p></div></div>
+        </div>
+        <div class="phone" role="img" aria-label="BookAPT owner app on a phone, sample data">
+          <div class="phone-in">
+            <div class="ph-head"><img src="assets/bookapt/bookapt-icon-192.png" alt=""><div><p>Burger &amp; Grill Co.</p><h3>Good morning</h3></div></div>
+            <div class="ph-card"><p class="m" style="font-size: 13px">Today &middot; 4 stores</p><div class="ph-stats"><div><b>$14,820</b><span>Sales</span></div><div><b>1,034</b><span>Orders</span></div><div><b>6</b><span>Catering</span></div></div></div>
+            <div class="ph-card"><p class="k">New catering request &middot; 5 min ago</p><p class="t">40 combo meals, Friday noon</p><p class="m">Troy &middot; Mike R. &middot; office lunch</p><div class="ph-btns"><span class="ph-btn">Send quote</span><span class="ph-btn alt">Call</span></div></div>
+            <div class="ph-card dark"><p class="k">Suggested for you</p><p class="t">Orders drop 60% from 2 to 4 PM. Send a $2-off afternoon combo to 1,200 nearby customers?</p><span class="ph-btn white">Launch offer</span></div>
+            <div class="ph-rows"><div><strong>Dearborn</strong><span>6 min wait</span></div><div><strong>Troy</strong><span>9 min wait</span></div><div><strong>Novi</strong><span>5 min wait</span></div><div><strong>Canton</strong><span>7 min wait</span></div></div>
+            <p class="sample">Sample data &middot; for illustration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="cta-band" id="contact">
+    <div class="wrap section">
+      <h2 class="h2">See your business on one screen.</h2>
+      <p class="sub">A 20-minute demo with your own locations, or book a time that works for you.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="mailto:info@orynsolutions.io?subject=BookAPT%20demo" data-demo>Get a demo</a>
+        <a class="btn btn-outline" href="tel:+12489075504" data-book>Book appointment</a>
+        <a class="link" href="tel:+12489075504">Call (248) 907-5504 &rsaquo;</a>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-in">
+      <span>&copy; <span id="year">2026</span> Oryn Inc. &middot; Novi, Michigan</span>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="/admin/login/">Admin</a>
+      </nav>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <!-- BookAPT widget: Get a Demo + Book Appointment -->
+  <script src="assets/js/oryn-widget.js"></script>
+  <script src="https://bookapt-payment-api.onrender.com/widget/bookapt-widget.js" data-business-id="qRBf1GuWZtQIiFfiQDrMAtL3mpE2" async></script>
+</body>
+</html>

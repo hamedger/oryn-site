@@ -3,146 +3,315 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BookApt Scheduling Platform | Oryn</title>
-  <meta name="description" content="BookApt is Oryn's online booking and scheduling platform for service businesses. Add appointment booking to your website in minutes and integrate with your existing tools.">
+  <title>BookAPT: The Business Platform Behind Your Website | Oryn</title>
+  <meta name="description" content="BookAPT runs the business behind your website: free-estimate requests straight to your phone, limited offers for slow hours, dashboards for every location and suggested next steps.">
   <link rel="canonical" href="https://orynsolutions.io/bookapt.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Oryn">
   <meta property="og:url" content="https://orynsolutions.io/bookapt.html">
-  <meta property="og:title" content="BookApt Scheduling Platform | Oryn">
-  <meta property="og:description" content="BookApt is Oryn's online booking and scheduling platform for service businesses. Add appointment booking to your website in minutes and integrate with your existing tools.">
+  <meta property="og:title" content="BookAPT: The Business Platform Behind Your Website | Oryn">
+  <meta property="og:description" content="BookAPT runs the business behind your website: free-estimate requests straight to your phone, limited offers for slow hours, dashboards for every location and suggested next steps.">
   <meta property="og:image" content="https://orynsolutions.io/assets/ORYN_Logo_Web_Assets/oryn_logo_vertical_1024.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BookApt Scheduling Platform | Oryn">
-  <meta name="twitter:description" content="BookApt is Oryn's online booking and scheduling platform for service businesses. Add appointment booking to your website in minutes and integrate with your existing tools.">
-  <meta name="twitter:image" content="https://orynsolutions.io/assets/ORYN_Logo_Web_Assets/oryn_logo_vertical_1024.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
   <link rel="icon" type="image/png" href="assets/ORYN_Logo_Web_Assets/oryn_logo_vertical_32.png">
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-content">
-      <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/ORYN_Logo_Web_Assets/oryn_logo_vertical_128.png" alt="Oryn logo">
-        <span class="brand-text">
-          <span class="tagline">Empowering Businesses with Intelligent Solutions</span>
-        </span>
-      </a>
+  <header class="header">
+    <div class="header-in">
+      <a class="logo" href="index.html" aria-label="Oryn home"><img src="assets/logos/oryn_logo_trimmed_240.png" alt="Oryn"></a>
       <input type="checkbox" id="nav-toggle" class="nav-toggle">
-      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </label>
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="business-systems.html">For Small Business</a>
-        <a href="software.html">Software &amp; Mobile Apps</a>
-        <a href="consulting.html">Consulting Services</a>
-        <a href="project-management.html">Project Management</a>
-        <a href="support.html">Support</a>
-        <a href="/admin/login/" class="nav-admin">Admin</a>
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Menu"><span></span><span></span><span></span></label>
+      <nav class="nav" aria-label="Main">
+        <a href="bookapt.html" aria-current="page" style="font-weight: 600;">BookAPT</a>
+        <a href="index.html#websites">Websites</a>
+        <a href="index.html#industries">Industries</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <a class="header-call" href="tel:+12489075504" aria-label="Call Oryn at (248) 907-5504">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
-        <span class="header-call-number">(248) 907-5504</span>
-      </a>
+      <a class="header-tel" href="tel:+12489075504">(248) 907-5504</a>
+      <div class="header-btns"><a class="btn btn-small btn-outline" href="tel:+12489075504" data-book>Book appointment</a><a class="btn btn-small" href="mailto:info@orynsolutions.io?subject=BookAPT%20demo" data-demo>Get a demo</a></div>
     </div>
   </header>
-
   <main>
-    <section class="subpage-hero">
-      <div class="container">
-        <span class="eyebrow">Product Spotlight</span>
-        <h1>BookApt Scheduling Platform</h1>
-        <p>BookApt empowers service-focused businesses with intelligent appointment scheduling, real-time insights, and embedded automation that delights customers while streamlining operations.</p>
-        <div class="cta-group">
-          <a class="cta" href="https://bookapt.io/" target="_blank" rel="noopener">Launch the BookApt web app</a>
-          <a class="cta-secondary" href="assets/bookapt-widget.zip" download>Download the BookApt widget package</a>
+    <section class="bk-hero">
+      <div class="wrap">
+        <img class="icon" src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT">
+        <h1 class="h1">Your business, in your pocket.</h1>
+        <p class="lead">BookAPT is the platform behind every Oryn website. It brings in leads, fills slow hours and shows how every location is doing, with suggested next steps.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:info@orynsolutions.io?subject=BookAPT%20demo" data-demo>Get a demo</a>
+          <a class="btn btn-outline" href="tel:+12489075504" data-book>Book appointment</a>
+        </div>
+        <p style="margin-top: 18px;"><a class="link" href="https://bookapt.io/" target="_blank" rel="noopener">Already a customer? Launch the platform &rsaquo;</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="dashboards" style="padding-top: 72px;">
+      <div class="dash-tabs">
+        <div class="wrap">
+          <h2 class="h2">One screen for every location.</h2>
+          <p class="sub" style="max-width: 660px; margin-left: auto; margin-right: auto;">See how each location is doing today and what to do next. Pick a business to see its dashboard.</p>
+        </div>
+        <input class="tab-in" type="radio" name="dash" id="d-auto" checked>
+        <input class="tab-in" type="radio" name="dash" id="d-food">
+        <div class="switch" role="tablist" aria-label="Sample business">
+          <label for="d-auto">Auto service &middot; 3 locations</label>
+          <label for="d-food">Restaurants &middot; 4 stores</label>
+        </div>
+        <div class="dash-panel auto">
+    <div class="screen">
+      <div class="browser" role="img" aria-label="Sample BookAPT dashboard for Quick Lube &amp; Auto Repair">
+        <div class="browser-bar"><i></i><i></i><i></i><span>app.bookapt.io / quick-lube / overview</span></div>
+        <div class="app">
+          <aside class="app-side">
+            <div class="app-brand"><img src="assets/bookapt/bookapt-icon-192.png" alt=""><strong>BookAPT</strong></div>
+            <span class="on">Overview</span><span>Estimate requests</span><span>Bays &amp; schedule</span><span>Offers</span><span>Customers</span><span>Staff</span><span>Payments</span>
+            <div class="note">Sample data &middot; for illustration</div>
+          </aside>
+          <div class="app-main">
+            <div class="app-top">
+              <div><p>Quick Lube &amp; Auto Repair</p><h2>All locations &middot; This week</h2></div>
+              <div class="seg"><span class="on">All</span><span>Novi</span><span>Livonia</span><span>Hartland</span></div>
+            </div>
+            <div class="kpis"><div class="kpi"><p>Revenue</p><p>$48,250</p><p>+12% vs last week</p></div><div class="kpi"><p>Cars serviced</p><p>456</p><p>+38 vs last week</p></div><div class="kpi"><p>Estimate requests</p><p>74</p><p>61 answered</p></div><div class="kpi"><p>Avg reply time</p><p>9 min</p><p>Was 42 min</p></div></div>
+            <div class="app-grid">
+              <div class="col">
+                <div class="panel">
+                  <div class="panel-h"><p>Cars serviced by day</p><p>Thursday is the slow day</p></div>
+                  <div class="bars"><div class="bar"><i style="height: 62%"></i><span>Mon</span></div><div class="bar"><i style="height: 48%"></i><span>Tue</span></div><div class="bar"><i style="height: 55%"></i><span>Wed</span></div><div class="bar"><i class="low" style="height: 38%"></i><span>Thu</span></div><div class="bar"><i style="height: 84%"></i><span>Fri</span></div><div class="bar"><i style="height: 96%"></i><span>Sat</span></div><div class="bar"><i style="height: 40%"></i><span>Sun</span></div></div>
+                  <div class="legend"><span><b></b>Normal</span><span><b class="low"></b>Slow day</span></div>
+                </div>
+                <div class="panel">
+                  <div class="panel-h"><p>Locations</p></div>
+                  <div class="table-wrap"><table class="table"><thead><tr><th>Location</th><th>Cars</th><th>Bay use</th><th>Open estimates</th><th>Revenue</th></tr></thead><tbody><tr><td>Novi</td><td>182</td><td>86%</td><td>3</td><td>$19,400</td></tr><tr><td>Livonia</td><td>141</td><td>64%</td><td>5</td><td>$14,900</td></tr><tr><td>Hartland</td><td>133</td><td>78%</td><td>2</td><td>$13,950</td></tr></tbody></table></div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="actions-panel"><p>Suggested actions</p><div class="action"><p>Livonia bays are 40% empty Thursday afternoon. Run a $10-off oil change offer?</p><p>Launch offer &rsaquo;</p></div><div class="action"><p>5 estimate requests at Livonia are waiting over an hour.</p><p>Reply now &rsaquo;</p></div><div class="action"><p>Brake jobs are up 30% at Novi. Add a tech on Saturday?</p><p>Open schedule &rsaquo;</p></div></div>
+                <div class="panel feed"><p>New estimate requests</p><div class="feed-item"><div><p>Brake pads, 2019 Honda Civic</p><p>Novi &middot; 4 min ago</p></div></div><div class="feed-item"><div><p>Check engine light, Ford F-150</p><p>Livonia &middot; 18 min ago</p></div></div><div class="feed-item"><div><p>Tire rotation + oil change</p><p>Hartland &middot; 32 min ago</p></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sample-note">Sample business and numbers, for illustration. Your dashboard shows your own locations.</p>
+    </div>
+</div>
+        <div class="dash-panel food">
+    <div class="screen">
+      <div class="browser" role="img" aria-label="Sample BookAPT dashboard for Burger &amp; Grill Co.">
+        <div class="browser-bar"><i></i><i></i><i></i><span>app.bookapt.io / burger-grill / overview</span></div>
+        <div class="app">
+          <aside class="app-side">
+            <div class="app-brand"><img src="assets/bookapt/bookapt-icon-192.png" alt=""><strong>BookAPT</strong></div>
+            <span class="on">Overview</span><span>Orders</span><span>Menu</span><span>Inventory</span><span>Offers</span><span>Catering requests</span><span>Staff</span>
+            <div class="note">Sample data &middot; for illustration</div>
+          </aside>
+          <div class="app-main">
+            <div class="app-top">
+              <div><p>Burger &amp; Grill Co.</p><h2>All stores &middot; Today</h2></div>
+              <div class="seg"><span class="on">All</span><span>Dearborn</span><span>Troy</span><span>Novi</span><span>Canton</span></div>
+            </div>
+            <div class="kpis"><div class="kpi"><p>Sales</p><p>$14,820</p><p>+8% vs last Tuesday</p></div><div class="kpi"><p>Orders</p><p>1,034</p><p>412 online</p></div><div class="kpi"><p>Avg ticket</p><p>$14.33</p><p>+$0.90</p></div><div class="kpi"><p>Catering requests</p><p>6</p><p>2 need a reply</p></div></div>
+            <div class="app-grid">
+              <div class="col">
+                <div class="panel">
+                  <div class="panel-h"><p>Orders by hour</p><p>Peak 12&ndash;1 PM &middot; Slow 2&ndash;4 PM</p></div>
+                  <div class="bars"><div class="bar"><i style="height: 20%"></i><span>10</span></div><div class="bar"><i style="height: 35%"></i><span>11</span></div><div class="bar"><i style="height: 62%"></i><span>12</span></div><div class="bar"><i style="height: 95%"></i><span>1</span></div><div class="bar"><i style="height: 88%"></i><span>2</span></div><div class="bar"><i class="low" style="height: 30%"></i><span>3</span></div><div class="bar"><i class="low" style="height: 22%"></i><span>4</span></div><div class="bar"><i style="height: 40%"></i><span>5</span></div><div class="bar"><i style="height: 78%"></i><span>6</span></div><div class="bar"><i style="height: 90%"></i><span>7</span></div><div class="bar"><i style="height: 70%"></i><span>8</span></div><div class="bar"><i style="height: 45%"></i><span>9</span></div></div>
+                  <div class="legend"><span><b></b>Normal</span><span><b class="low"></b>Slow hours</span></div>
+                </div>
+                <div class="panel">
+                  <div class="panel-h"><p>Stores</p></div>
+                  <div class="table-wrap"><table class="table"><thead><tr><th>Store</th><th>Orders</th><th>Sales</th><th>Avg wait</th><th>Top item</th></tr></thead><tbody><tr><td>Dearborn</td><td>318</td><td>$4,610</td><td>6 min</td><td>Double smash</td></tr><tr><td>Troy</td><td>274</td><td>$3,920</td><td>9 min</td><td>Wings combo</td></tr><tr><td>Novi</td><td>241</td><td>$3,410</td><td>5 min</td><td>Chicken sandwich</td></tr><tr><td>Canton</td><td>201</td><td>$2,880</td><td>7 min</td><td>Double smash</td></tr></tbody></table></div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="actions-panel"><p>Suggested actions</p><div class="action"><p>All stores slow down 2&ndash;4 PM. Send a $2-off afternoon combo to nearby customers?</p><p>Launch offer &rsaquo;</p></div><div class="action"><p>Troy will run out of wings by 6 PM at today&rsquo;s pace.</p><p>Reorder &rsaquo;</p></div><div class="action"><p>Troy wait time is 9 min, highest of all stores. Add a cashier at dinner?</p><p>Open schedule &rsaquo;</p></div></div>
+                <div class="panel feed"><p>Live offers</p><div class="feed-item"><div><p>Lunch combo $9.99</p><p>All stores &middot; ends Friday</p></div><strong>186 used</strong></div><div class="feed-item"><div><p>Free fries with app order</p><p>Novi, Canton</p></div><strong>74 used</strong></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sample-note">Sample business and numbers, for illustration. Your dashboard shows your own locations.</p>
+    </div>
+</div>
+      </div>
+    </section>
+
+    <section class="section section-soft" style="padding: 72px 0;">
+      <div class="wrap">
+        <div class="features">
+          <div><h3>Never miss a lead.</h3><p>Free-estimate requests go straight to your phone.</p></div>
+          <div><h3>Fill slow hours.</h3><p>Launch a limited-time offer in a few taps.</p></div>
+          <div><h3>See every location.</h3><p>Revenue, traffic and wait times, store by store.</p></div>
+          <div><h3>Know what to do next.</h3><p>Suggested actions based on how the week is going.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="estimates">
+      <div class="wide">
+        <p class="center" style="font-size: 15px; font-weight: 600; color: var(--muted);">Free Estimates</p>
+        <h2 class="h2 center" style="margin-top: 8px;">Answer first. Win the job.</h2>
+        <p class="problem"><strong>The problem:</strong> requests sit in an inbox or voicemail for hours. By the time you call back, the customer already went with the shop that answered first.</p>
+        <div class="flow-phones"><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #e8e8ed; color: #1d1d1f; border-radius: 999px; padding: 5px 12px">Customer's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 700">Quick Lube &amp; Auto</span><span style="font-size: 12px; color: #6e6e73">quicklube.com</span></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 17px; font-weight: 700; color: #1d1d1f; line-height: 1.35; ">Get a free estimate</p><p style="margin: 0; font-size: 12px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Reply in minutes, not days.</p><div style="border: 1px solid #e8e8ed; border-radius: 10px; padding: 8px 10px"><p style="margin: 0; font-size: 10px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Service</p><p style="margin: 0; font-size: 13px; font-weight: 500; color: #1d1d1f; line-height: 1.35; ">Brakes making noise</p></div><div style="border: 1px solid #e8e8ed; border-radius: 10px; padding: 8px 10px"><p style="margin: 0; font-size: 10px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Vehicle</p><p style="margin: 0; font-size: 13px; font-weight: 500; color: #1d1d1f; line-height: 1.35; ">2019 Honda Civic</p></div><div style="border: 1px solid #e8e8ed; border-radius: 10px; padding: 8px 10px"><p style="margin: 0; font-size: 10px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Location</p><p style="margin: 0; font-size: 13px; font-weight: 500; color: #1d1d1f; line-height: 1.35; ">Novi</p></div><div style="border: 1px solid #e8e8ed; border-radius: 10px; padding: 8px 10px"><p style="margin: 0; font-size: 10px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Phone</p><p style="margin: 0; font-size: 13px; font-weight: 500; color: #1d1d1f; line-height: 1.35; ">(248) 555-0142</p></div><div style="display: flex; align-items: center; gap: 8px; border: 1px dashed #c7c7cc; border-radius: 10px; padding: 8px 10px"><div style="width: 36px; height: 36px; border-radius: 8px; background: #e8e8ed"></div><p style="margin: 0; font-size: 12px; font-weight: 500; color: #6e6e73; line-height: 1.35; ">1 photo added</p></div><div style="display: flex; margin-top: 4px"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Send request</div></div></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 1</p><h3>Customer asks on your site</h3><p class="d">A short form on your website: what they need, their car, a photo. Works day or night.</p></div></div><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 5px 12px">Owner's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #000000; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<p style="margin: 0; font-size: 14px; font-weight: 500; color: #c9d1de; line-height: 1.35; text-align: center; margin-top: 10px">Thursday, December 18</p><p style="margin: 0; font-size: 64px; font-weight: 600; color: #ffffff; line-height: 1.35; text-align: center; letter-spacing: -0.03em; line-height: 1">9:41</p><div style="margin-top: 26px; background: rgba(255,255,255,0.16); border-radius: 18px; padding: 12px; display: flex; gap: 10px"><img src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT" style="width: 30px; height: 30px; border-radius: 7px"><div style="flex: 1"><div style="display: flex; justify-content: space-between"><p style="margin: 0; font-size: 11px; font-weight: 600; color: #c9d1de; line-height: 1.35; ">BOOKAPT</p><p style="margin: 0; font-size: 11px; font-weight: 400; color: #c9d1de; line-height: 1.35; ">now</p></div><p style="margin: 0; font-size: 14px; font-weight: 600; color: #ffffff; line-height: 1.35; ">New estimate request &#183; Novi</p><p style="margin: 0; font-size: 13px; font-weight: 400; color: #ffffff; line-height: 1.35; ">Brake noise, 2019 Honda Civic. Photo attached. Wants a quote today.</p></div></div><div style="background: rgba(255,255,255,0.16); border-radius: 18px; padding: 12px; display: flex; gap: 10px"><img src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT" style="width: 30px; height: 30px; border-radius: 7px"><div style="flex: 1"><p style="margin: 0; font-size: 14px; font-weight: 600; color: #ffffff; line-height: 1.35; ">Reminder</p><p style="margin: 0; font-size: 13px; font-weight: 400; color: #ffffff; line-height: 1.35; ">Shops that reply in 5 minutes win more jobs. Tap to answer.</p></div></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 2</p><h3>Your phone buzzes right away</h3><p class="d">No inbox to check. The request lands on your phone with the details and photo.</p></div></div><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 5px 12px">Owner's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="display: flex; align-items: center; gap: 8px"><img src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT" style="width: 26px; height: 26px; border-radius: 7px"><div><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Estimate request &#183; Novi</p><p style="margin: 0; font-size: 16px; font-weight: 700; color: #1d1d1f; line-height: 1.35; ">Sarah K.</p></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 14px; font-weight: 600; color: #1d1d1f; line-height: 1.35; ">Brake noise, 2019 Honda Civic</p><div style="height: 70px; border-radius: 10px; background: #e8e8ed; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #6e6e73">Customer photo</div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Your quote</p><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Front brake pads</span><span style="font-weight: 600">$180</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Labor</span><span style="font-weight: 600">$120</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0;  font-size: 13px"><span style="color: #6e6e73">Total</span><span style="font-weight: 600">$300</span></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; padding: 10px 12px"><p style="margin: 0; font-size: 12px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Saved template: Brakes, sedan</p></div><div style="display: flex; gap: 6px; margin-top: auto"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Send quote</div><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #f0f0f3; color: #1d1d1f; border-radius: 999px; padding: 10px 12px">Call</div></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 3</p><h3>You send a quote in a minute</h3><p class="d">Use a saved price template or call back with one tap. Any manager at any location can answer.</p></div></div><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #e8e8ed; color: #1d1d1f; border-radius: 999px; padding: 5px 12px">Customer's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Text message &#183; 4 min after request</p><p style="margin: 0; font-size: 14px; font-weight: 500; color: #1d1d1f; line-height: 1.35; ">Quick Lube sent your estimate: $300 for front brake pads.</p></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Your estimate</p><p style="margin: 0; font-size: 30px; font-weight: 700; color: #1d1d1f; line-height: 1.35; letter-spacing: -0.02em">$300</p><p style="margin: 0; font-size: 13px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Front brake pads + labor &#183; Novi</p><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; margin-top: 6px">Pick a time</p><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px"><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #1d3557; color: #fff">Fri 9:00</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">Fri 1:30</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">Sat 10:00</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">Sat 2:00</div></div><div style="display: flex; margin-top: 6px"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Approve &amp; book</div></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; padding: 10px 12px"><p style="margin: 0; font-size: 13px; font-weight: 600; color: #1d3557; line-height: 1.35; ">&#10003; Booked. Owner notified.</p></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 4</p><h3>They approve and book</h3><p class="d">The customer sees the price, picks a time and books. You get notified.</p></div></div></div>
+        <div class="wrap" style="padding: 0;">
+          <div class="benefits"><div class="benefit"><b>First reply wins</b><p>Customers usually go with whoever answers first. Your phone makes that you.</p></div><div class="benefit"><b>No lost leads</b><p>Night and weekend requests are saved and waiting, never buried in email.</p></div><div class="benefit"><b>Quote to booking</b><p>The quote, the approval and the appointment happen in one place.</p></div><div class="benefit"><b>Tracked</b><p>Requests, quotes sent, jobs booked and reply time for every location.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="offers">
+      <div class="wide">
+        <p class="center" style="font-size: 15px; font-weight: 600; color: var(--muted);">Limited Offers</p>
+        <h2 class="h2 center" style="margin-top: 8px;">Fill slow hours in two taps.</h2>
+        <p class="problem"><strong>The problem:</strong> empty bays and quiet tables still cost rent and wages. Flyer coupons bring discount hunters at the wrong times, and you can't see what they earned.</p>
+        <div class="flow-phones"><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 5px 12px">Owner's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="display: flex; align-items: center; gap: 8px"><img src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT" style="width: 26px; height: 26px; border-radius: 7px"><div><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Quick Lube &amp; Auto · Livonia</p><p style="margin: 0; font-size: 16px; font-weight: 700; color: #1d1d1f; line-height: 1.35; ">Today</p></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #1d3557; line-height: 1.35; ">Suggested for you</p><p style="margin: 0; font-size: 15px; font-weight: 600; color: #1d1d1f; line-height: 1.35; ">Thursday 2&#8211;5 PM is 40% empty at Livonia.</p><p style="margin: 0; font-size: 13px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Last month a $10 offer filled 18 spots in this window.</p><div style="display: flex; gap: 6px; margin-top: 4px"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Create offer</div><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #f0f0f3; color: #1d1d1f; border-radius: 999px; padding: 10px 12px">Not now</div></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Bays booked, Thursday</p><div style="display: flex; align-items: flex-end; gap: 6px; height: 90px"><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 78px; border-radius: 4px; background: #1d3557"></div><span style="font-size: 10px; color: #6e6e73">9a</span></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 70px; border-radius: 4px; background: #1d3557"></div><span style="font-size: 10px; color: #6e6e73">11a</span></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 62px; border-radius: 4px; background: #1d3557"></div><span style="font-size: 10px; color: #6e6e73">1p</span></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 26px; border-radius: 4px; background: #c7c7cc"></div><span style="font-size: 10px; color: #6e6e73">2p</span></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 22px; border-radius: 4px; background: #c7c7cc"></div><span style="font-size: 10px; color: #6e6e73">3p</span></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 30px; border-radius: 4px; background: #c7c7cc"></div><span style="font-size: 10px; color: #6e6e73">4p</span></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 66px; border-radius: 4px; background: #1d3557"></div><span style="font-size: 10px; color: #6e6e73">5p</span></div></div><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Gray = empty bays</p></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 1</p><h3>BookAPT spots a slow time</h3><p class="d">It watches bookings at every location and tells you when a block of hours is running empty.</p></div></div><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 5px 12px">Owner's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="display: flex; align-items: center; gap: 8px"><img src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT" style="width: 26px; height: 26px; border-radius: 7px"><div><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">New offer</p><p style="margin: 0; font-size: 16px; font-weight: 700; color: #1d1d1f; line-height: 1.35; ">Set it up in 30 seconds</p></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Offer</p><p style="margin: 0; font-size: 15px; font-weight: 600; color: #1d1d1f; line-height: 1.35; ">$10 off full-synthetic oil change</p></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Only</span><span style="font-weight: 600">20 spots</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Ends</span><span style="font-weight: 600">Thu 5:00 PM</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Location</span><span style="font-weight: 600">Livonia</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0;  font-size: 13px"><span style="color: #6e6e73">Send to</span><span style="font-weight: 600">240 past customers</span></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Preview</p><p style="margin: 0; font-size: 13px; font-weight: 400; color: #1d1d1f; line-height: 1.35; ">Quick Lube: $10 off oil change this Thursday 2&#8211;5 PM. Only 20 spots. Tap to claim.</p></div><div style="display: flex; margin-top: auto"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Send offer</div></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 2</p><h3>You pick the offer</h3><p class="d">Choose the deal, how many spots and when it ends. BookAPT suggests who to send it to.</p></div></div><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #e8e8ed; color: #1d1d1f; border-radius: 999px; padding: 5px 12px">Customer's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Text message &#183; now</p><p style="margin: 0; font-size: 14px; font-weight: 500; color: #1d1d1f; line-height: 1.35; ">Quick Lube: $10 off your oil change Thu 2&#8211;5 PM. Only 20 spots.</p></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><div style="display: flex; align-items: center; gap: 8px"><div style="width: 34px; height: 34px; border-radius: 9px; background: #1d3557; color: #fff; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center">QL</div><div><p style="margin: 0; font-size: 13px; font-weight: 600; color: #1d1d1f; line-height: 1.35; ">Quick Lube &amp; Auto</p><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Livonia</p></div></div><p style="margin: 0; font-size: 17px; font-weight: 700; color: #1d1d1f; line-height: 1.35; margin-top: 6px">$10 off full-synthetic oil change</p><div style="display: flex; gap: 6px; margin: 4px 0"><span style="font-size: 12px; font-weight: 600; background: #f0f0f3; border-radius: 999px; padding: 5px 10px">Ends in 3h 12m</span><span style="font-size: 12px; font-weight: 600; background: #f0f0f3; border-radius: 999px; padding: 5px 10px">7 of 20 left</span></div><p style="margin: 0; font-size: 12px; font-weight: 600; color: #6e6e73; line-height: 1.35; ">Pick a time</p><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px"><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">2:00</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #1d3557; color: #fff">2:30</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">3:15</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">3:45</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">4:15</div><div style="text-align: center; font-size: 12px; font-weight: 600; border-radius: 10px; padding: 8px 0; background: #f0f0f3">4:30</div></div><div style="display: flex; margin-top: 6px"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Claim my spot</div></div></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 3</p><h3>Customers claim a spot</h3><p class="d">They get a text with a countdown and limited spots, pick a time and book in one tap.</p></div></div><div><div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 5px 12px">Owner's phone</span>
+<div style="width: 280px; height: 580px; box-sizing: border-box; background: #1d1d1f; border-radius: 44px; padding: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.12)">
+<div style="width: 100%; height: 100%; box-sizing: border-box; background: #f5f5f7; border-radius: 35px; padding: 44px 14px 16px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; position: relative">
+<div style="position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: #1d1d1f; border-radius: 999px"></div>
+<div style="display: flex; align-items: center; gap: 8px"><img src="assets/bookapt/bookapt-icon-192.png" alt="BookAPT" style="width: 26px; height: 26px; border-radius: 7px"><div><p style="margin: 0; font-size: 11px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Offer results</p><p style="margin: 0; font-size: 16px; font-weight: 700; color: #1d1d1f; line-height: 1.35; ">$10 off oil change</p></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><div style="display: flex; justify-content: space-between; align-items: baseline"><p style="margin: 0; font-size: 13px; font-weight: 400; color: #6e6e73; line-height: 1.35; ">Spots claimed</p><p style="margin: 0; font-size: 22px; font-weight: 700; color: #1d1d1f; line-height: 1.35; ">18 / 20</p></div><div style="height: 8px; background: #f0f0f3; border-radius: 999px"><div style="width: 90%; height: 8px; background: #1d3557; border-radius: 999px"></div></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Extra revenue</span><span style="font-weight: 600">$1,240</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">New customers</span><span style="font-weight: 600">6</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f0f0f3; font-size: 13px"><span style="color: #6e6e73">Upsells (wipers, filters)</span><span style="font-weight: 600">$310</span></div><div style="display: flex; justify-content: space-between; padding: 7px 0;  font-size: 13px"><span style="color: #6e6e73">Time to fill</span><span style="font-weight: 600">2h 40m</span></div></div><div style="background: #ffffff; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; "><p style="margin: 0; font-size: 12px; font-weight: 600; color: #1d3557; line-height: 1.35; ">Suggested next</p><p style="margin: 0; font-size: 14px; font-weight: 600; color: #1d1d1f; line-height: 1.35; ">Run it again next Thursday?</p><div style="display: flex; gap: 6px; margin-top: 4px"><div style="flex: 1; text-align: center; font-size: 13px; font-weight: 600; background: #1d3557; color: #ffffff; border-radius: 999px; padding: 10px 12px">Repeat weekly</div></div></div>
+</div>
+</div>
+</div><div class="step-cap"><p class="n">Step 4</p><h3>You see what it earned</h3><p class="d">Spots filled, extra revenue and new customers. Repeat it with one tap if it worked.</p></div></div></div>
+        <div class="wrap" style="padding: 0;">
+          <div class="benefits"><div class="benefit"><b>Busy when it's slow</b><p>Offers go out only for the hours you need filled, so you don't discount your busy times.</p></div><div class="benefit"><b>Urgency that works</b><p>A deadline and a few spots get people to book today instead of someday.</p></div><div class="benefit"><b>Wake up past customers</b><p>Offers go to people who already used you, so it costs nothing to reach them.</p></div><div class="benefit"><b>Results in dollars</b><p>Every offer shows spots claimed and revenue, so you keep the ones that pay.</p></div></div>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="container">
-        <div class="highlight">
-          <h2>Designed for modern service delivery</h2>
-          <p>BookApt blends Oryn’s AI expertise with customer-centric design to remove friction from booking journeys. Teams can configure tailored experiences, optimize staffing, and act on data that keeps utilization high.</p>
+      <div class="wrap split">
+        <div>
+          <h2 class="h2">Every location, in your pocket.</h2>
+          <p class="sub">The owner app shows what matters today, and tells you when to act.</p>
+          <div class="points"><div><h3>Requests come to you</h3><p>Estimate and catering requests reach your phone in seconds. Reply with a price or a call.</p></div><div><h3>See which location needs help</h3><p>Busy bays, wait times and revenue by location, so you know where to act.</p></div><div><h3>Launch an offer in one tap</h3><p>When a location is quiet, BookAPT suggests a limited offer for nearby customers.</p></div></div>
         </div>
-        <div class="info-grid">
-          <div class="info-card">
-            <h3>Core capabilities</h3>
-            <ul>
-              <li>Smart availability and preference-based scheduling</li>
-              <li>Automated reminders with two-way confirmations</li>
-              <li>Role-based dashboards for staff and leadership</li>
-              <li>AI-driven intent detection for self-service bookings</li>
-            </ul>
-          </div>
-          <div class="info-card">
-            <h3>Experience enhancements</h3>
-            <ul>
-              <li>Embeddable widget for websites, portals, and mobile apps</li>
-              <li>White-label themes and localization support</li>
-              <li>Omnichannel messaging integrations</li>
-              <li>Accessibility-first design patterns</li>
-            </ul>
+        <div class="phone" role="img" aria-label="BookAPT owner app on a phone, sample data">
+          <div class="phone-in">
+            <div class="ph-head"><img src="assets/bookapt/bookapt-icon-192.png" alt=""><div><p>Quick Lube &amp; Auto Repair</p><h3>Good morning</h3></div></div>
+            <div class="ph-card"><p class="m" style="font-size: 13px">Today &middot; 3 locations</p><div class="ph-stats"><div><b>$6,940</b><span>Revenue</span></div><div><b>64</b><span>Cars</span></div><div><b>11</b><span>Requests</span></div></div></div>
+            <div class="ph-card"><p class="k">New estimate request &middot; 2 min ago</p><p class="t">Brake pads, 2019 Honda Civic</p><p class="m">Novi &middot; Sarah K. &middot; wants a quote today</p><div class="ph-btns"><span class="ph-btn">Send quote</span><span class="ph-btn alt">Call</span></div></div>
+            <div class="ph-card dark"><p class="k">Suggested for you</p><p class="t">Livonia has 7 open slots this afternoon. Send a $10-off oil change to 240 nearby customers?</p><span class="ph-btn white">Launch offer</span></div>
+            <div class="ph-rows"><div><strong>Novi</strong><span>86% bays busy</span></div><div><strong>Livonia</strong><span>58% bays busy</span></div><div><strong>Hartland</strong><span>74% bays busy</span></div></div>
+            <p class="sample">Sample data &middot; for illustration</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>Integrate with your ecosystem</h2>
-        <p>BookApt connects with leading CRMs, billing systems, and collaboration suites. Our API-first architecture and pre-built connectors accelerate deployment while supporting custom workflows.</p>
-        <div class="info-grid">
-          <div class="info-card">
-            <h3>Platform integrations</h3>
-            <ul>
-              <li>Customer engagement: Salesforce, HubSpot, Microsoft Dynamics</li>
-              <li>Productivity and collaboration: Microsoft 365, Google Workspace, Slack</li>
-              <li>Payments and invoicing: Stripe, Square, QuickBooks</li>
-            </ul>
-          </div>
-          <div class="info-card">
-            <h3>Security and compliance</h3>
-            <ul>
-              <li>Data residency options with encryption in transit and at rest</li>
-              <li>Audit logging and granular access controls</li>
-              <li>Support for SOC 2 and HIPAA-aligned environments</li>
-            </ul>
-          </div>
+    <section class="section section-soft">
+      <div class="wrap">
+        <h2 class="h2 center">Plus the everyday tools.</h2>
+        <div class="tools">
+          <div class="tool" style="background:#fff"><h3>Scheduling</h3><p>Online booking and staff calendars for every location.</p></div>
+          <div class="tool" style="background:#fff"><h3>Payments</h3><p>Take deposits and payments online or in person.</p></div>
+          <div class="tool" style="background:#fff"><h3>Reminders</h3><p>Automatic texts so customers show up on time.</p></div>
+          <div class="tool" style="background:#fff"><h3>Customer history</h3><p>Every visit, quote and order in one place.</p></div>
+          <div class="tool" style="background:#fff"><h3>Online ordering</h3><p>Orders and pickup times for restaurants and shops.</p></div>
+          <div class="tool" style="background:#fff"><h3>Owner app</h3><p>All of it on your phone, wherever you are.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>Get started with BookApt</h2>
-        <p>Access the embeddable widget, review implementation guides, and connect with Oryn consultants to tailor BookApt to your business model.</p>
-        <div class="cta-group">
-          <a class="cta" href="https://bookapt.io/" target="_blank" rel="noopener">Launch the BookApt web app</a>
-          <a class="cta" href="assets/bookapt-widget.zip" download>Download the BookApt widget package</a>
-          <a class="cta-secondary" href="mailto:info@orynsolutions.io?subject=BookApt%20Implementation%20Request">Request an implementation workshop</a>
-          <a class="cta-secondary" href="software.html">Explore all software offerings</a>
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <h2 class="h2 center">Pricing.</h2>
+        <div class="bk-price">
+          <div class="plan"><h3>BookAPT</h3><p><span class="per">from </span><span class="price">$79.99</span><span class="per"> /mo</span></p><p class="desc">For businesses that already have a website. We add BookAPT to it.</p><a class="btn btn-small" href="mailto:info@orynsolutions.io?subject=BookAPT%20demo" data-demo>Get a demo</a></div>
+          <div class="plan pop"><h3>Website + BookAPT</h3><p><span class="per">from </span><span class="price">$279.99</span><span class="per"> /mo</span></p><p class="desc">A new website, live in 5 days, with BookAPT built in. Setup $500.</p><a class="btn btn-small" href="index.html#pricing">See plans</a></div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p class="footer-location">Based in Novi, Michigan — serving small businesses and growing companies across Metro Detroit and statewide.</p>
-      <p>&copy; <span id="year"></span> Oryn Inc. All rights reserved. | <a href="privacy-policy.html" style="color: rgba(255, 255, 255, 0.72);">Privacy Policy</a> | <a href="support.html" style="color: rgba(255, 255, 255, 0.72);">Support</a></p>
+  <section class="cta-band" id="contact">
+    <div class="wrap section">
+      <h2 class="h2">See your business on one screen.</h2>
+      <p class="sub">A 20-minute demo with your own locations, or book a time that works for you.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="mailto:info@orynsolutions.io?subject=BookAPT%20demo" data-demo>Get a demo</a>
+        <a class="btn btn-outline" href="tel:+12489075504" data-book>Book appointment</a>
+        <a class="link" href="tel:+12489075504">Call (248) 907-5504 &rsaquo;</a>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-in">
+      <span>&copy; <span id="year">2026</span> Oryn Inc. &middot; Novi, Michigan</span>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="/admin/login/">Admin</a>
+      </nav>
     </div>
   </footer>
-
-  <script>
-    const yearEl = document.getElementById('year');
-    if (yearEl) {
-      yearEl.textContent = new Date().getFullYear();
-    }
-  </script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <!-- BookAPT widget: Get a Demo + Book Appointment -->
+  <script src="assets/js/oryn-widget.js"></script>
+  <script src="https://bookapt-payment-api.onrender.com/widget/bookapt-widget.js" data-business-id="qRBf1GuWZtQIiFfiQDrMAtL3mpE2" async></script>
 </body>
 </html>
-
