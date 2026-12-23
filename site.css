@@ -354,3 +354,9 @@ h1, h2, h3, p { margin: 0; }
 
 /* Keep anchored sections clear of the sticky header */
 section[id] { scroll-margin-top: 80px; }
+
+/* Client sites */
+.clients { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-top: 48px; }
+.client-card { padding: 28px; }
+.client-card h3 { font-size: 22px; }
+#clients { scroll-margin-top: 100px; }
